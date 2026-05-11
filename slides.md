@@ -131,5 +131,54 @@ The work done $W$ is positive when the system expands against an external pressu
 
 ---
 
+
+---
+
+:::: {.columns}
+::: {.column width="50%"}
+### Age Distribution
+Analysis of the student age demographic.
+:::
+::: {.column width="50%"}
+<iframe data-src='media/plots/age_hist.html' width='100%' height='500px' style='border:none;'></iframe>
+:::
+::::
+
+---
+
+:::: {.columns}
+::: {.column width="50%"}
+### Performance by Gender
+Comparing average Math scores between Male and Female students.
+:::
+::: {.column width="50%"}
+<iframe data-src='media/plots/math_sex_bar.html' width='100%' height='500px' style='border:none;'></iframe>
+:::
+::::
+
+---
+
+:::: {.columns}
+::: {.column width="50%"}
+### Weight Variance
+Boxplot showing the distribution and outliers for weight grouped by sex.
+:::
+::: {.column width="50%"}
+<iframe data-src='media/plots/weight_box.html' width='100%' height='500px' style='border:none;'></iframe>
+:::
+::::
+
+---
+
+:::: {.columns}
+::: {.column width="50%"}
+### Height vs. Weight
+Exploring the correlation between physical metrics across genders.
+:::
+::: {.column width="50%"}
+<iframe data-src='media/plots/hw_scatter.html' width='100%' height='500px' style='border:none;'></iframe>
+:::
+::::
+
 # Bibliography
 <div id="refs"></div>
